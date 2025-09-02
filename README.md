@@ -116,15 +116,22 @@ This project is built with:
 
 ## How can I deploy this project?
 
-This project can be deployed to various platforms. Here are some options:
+### Deploy with Vercel
 
-### Vercel
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FVitesh21%2Fgreedygames)
 
-### Netlify
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Vitesh21/greedygames)
+Or deploy using the Vercel CLI:
 
-### Docker
+```bash
+# Install Vercel CLI if you haven't already
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+### Alternative: Docker Deployment
+
 ```bash
 docker-compose build
 docker-compose up -d
@@ -135,7 +142,6 @@ docker-compose up -d
 Yes, you can connect a custom domain through your hosting provider's settings. The process varies by platform:
 
 - **Vercel**: Project Settings > Domains
-- **Netlify**: Site Settings > Domain Management
 - **Other**: Consult your hosting provider's documentation
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
