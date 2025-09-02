@@ -109,15 +109,33 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
+- React Router
+- React Query
+- Firebase Authentication
+- Tailwind CSS
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/8d186d88-56db-49e3-9a45-61a8e1e8860b) and click on Share -> Publish.
+This project can be deployed to various platforms. Here are some options:
 
-## Can I connect a custom domain to my Lovable project?
+### Vercel
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FVitesh21%2Fgreedygames)
 
-Yes, you can!
+### Netlify
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Vitesh21/greedygames)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### Docker
+```bash
+docker-compose build
+docker-compose up -d
+```
+
+## Can I connect a custom domain to my project?
+
+Yes, you can connect a custom domain through your hosting provider's settings. The process varies by platform:
+
+- **Vercel**: Project Settings > Domains
+- **Netlify**: Site Settings > Domain Management
+- **Other**: Consult your hosting provider's documentation
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
