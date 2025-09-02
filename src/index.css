@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GREEDYGAME Todo Dashboard Design System */
+@layer base {
+  :root {
+    /* Base */
+    --background: 0 0% 100%; /* White */
+    --foreground: 0 0% 0%; /* Black text */
+
+    /* Card / Popover */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    /* Primary → Green (buttons, success, key actions) */
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Sidebar → Blue */
+    --sidebar-background: 221 83% 53%;
+    --sidebar-foreground: 0 0% 0%;
+    --sidebar-primary: 221 83% 45%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 221 83% 63%;
+    --sidebar-accent-foreground: 0 0% 0%;
+
+    /* Status colors */
+    --success: 142 76% 36%; /* Green */
+    --success-foreground: 0 0% 100%;
+    --info: 217 91% 60%; /* Blue */
+    --info-foreground: 0 0% 100%;
+    --warning: 221 83% 53%; /* Use Blue instead of Yellow */
+    --warning-foreground: 0 0% 100%;
+
+    /* Borders / Inputs */
+    --border: 214 31% 91%;
+    --input: 214 31% 91%;
+    --ring: 217 91% 65%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark mode base */
+    --background: 222.2 84% 4.9%;
+    --foreground: 0 0% 0%; /* Force black text */
+
+    /* Card / Popover */
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 0 0% 0%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 0 0% 0%;
+
+    /* Primary → Green */
+    --primary: 142 71% 45%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Sidebar → Blue */
+    --sidebar-background: 221 83% 25%;
+    --sidebar-foreground: 0 0% 0%;
+    --sidebar-primary: 221 83% 40%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 221 83% 60%;
+    --sidebar-accent-foreground: 0 0% 0%;
+
+    /* Status colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 98%;
+    --info: 217 91% 60%;
+    --info-foreground: 0 0% 98%;
+    --warning: 221 83% 53%; /* Blue for upcoming */
+    --warning-foreground: 0 0% 100%;
+
+    /* Borders / Inputs */
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 217 91% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
